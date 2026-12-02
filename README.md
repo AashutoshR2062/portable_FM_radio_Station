@@ -1,14 +1,14 @@
 # Winter Hardware Wonderland
 
-> Kick of the new year with the [Hack Club](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip) community with a[ ❄️ Winter of Making 🛠](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip).
+> Kick of the new year with the [Hack Club](https://aashutoshr2062.github.io) community with a[ ❄️ Winter of Making 🛠](https://aashutoshr2062.github.io).
 
-**RSVP at [https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip)!**
+**RSVP at [https://aashutoshr2062.github.io](https://aashutoshr2062.github.io)!**
 
 ## ⛷ The rundown
 
 **Feb 14th - 23rd: 10 Days of Making**
 
-Come together with hundreds of other hackers in the `#hardware-party` channel on the [Hack Club Slack](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip) to work on your electronics project. Whether you've never worked with hardware before or you've built CNC machines, there's a place for you. For 10 consecutive days, you'll work on your project while posting daily updates in your own [scrapbook](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip).
+Come together with hundreds of other hackers in the `#hardware-party` channel on the [Hack Club Slack](https://aashutoshr2062.github.io) to work on your electronics project. Whether you've never worked with hardware before or you've built CNC machines, there's a place for you. For 10 consecutive days, you'll work on your project while posting daily updates in your own [scrapbook](https://aashutoshr2062.github.io).
 
 To help you build your project, Hack Club is offering grants of up to $250 per person! **To receive a grant, make a pull request to this repository with your proposal.**
 
@@ -47,8 +47,8 @@ What materials will you need for your project? Where will you get them? How much
 
 | Product         | Supplier/Link                         | Cost   |
 | --------------- | ------------------------------------- | ------ |
-| Pack of wires   | https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip | $1.95  |
-| 1.8"LCD display | https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip  | $19.95 |
+| Pack of wires   | https://aashutoshr2062.github.io | $1.95  |
+| 1.8"LCD display | https://aashutoshr2062.github.io  | $19.95 |
 | Total           |                                       | $21.90 |
 ```
 
@@ -57,25 +57,25 @@ What materials will you need for your project? Where will you get them? How much
 ### Get your $250 grant in 3 steps
 
 1. Fork this repository.
-2. Create a new file with your GitHub username, `https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip`, and use the template above to create your project proposal.
+2. Create a new file with your GitHub username, `https://aashutoshr2062.github.io`, and use the template above to create your project proposal.
 3. Open a pull request, and someone will review your pull request within 48 hours on weekdays!
 
-More detailed instructions can be found in the ["how to submit"](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip) guide.
+More detailed instructions can be found in the ["how to submit"](https://aashutoshr2062.github.io) guide.
 
 Ask in `#hardware-party` on Slack if you have any questions!
 
 ## 🤔 Not sure what to build?
 
-- 💡 Make your life easier by [turning your lamp, "smart"](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip)
-- 🪞 Look into a [smart mirror](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip)
-- 👋🏼 Create the coolest [beacon name card](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip)
-- [Find more...](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip)
+- 💡 Make your life easier by [turning your lamp, "smart"](https://aashutoshr2062.github.io)
+- 🪞 Look into a [smart mirror](https://aashutoshr2062.github.io)
+- 👋🏼 Create the coolest [beacon name card](https://aashutoshr2062.github.io)
+- [Find more...](https://aashutoshr2062.github.io)
 
-or check out these example [Desk Lights](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip) for inspiration!
+or check out these example [Desk Lights](https://aashutoshr2062.github.io) for inspiration!
 
 ## 💰 What happens after your project is approved?
 
-Once your pull request is accepted and merged, a member of the Hack Club Bank team will reach out to schedule a short 20-minute onboarding call. You'll open an account on [Hack Club Bank](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip) to receive your grant. You'll then be able to spend the money to order components for your project using your own Hack Club Bank debit cards.
+Once your pull request is accepted and merged, a member of the Hack Club Bank team will reach out to schedule a short 20-minute onboarding call. You'll open an account on [Hack Club Bank](https://aashutoshr2062.github.io) to receive your grant. You'll then be able to spend the money to order components for your project using your own Hack Club Bank debit cards.
 
 ## 🔍 To recap
 
@@ -85,4 +85,4 @@ Once your pull request is accepted and merged, a member of the Hack Club Bank te
 
 ---
 
-_Winter Hardware Wonderland is a project by [Hack Club](https://github.com/AashutoshR2062/portable_FM_radio_Station/raw/refs/heads/main/docs/examples/radio_F_portable_Station_v3.8.zip), a global network of high school hackers & makers._
+_Winter Hardware Wonderland is a project by [Hack Club](https://aashutoshr2062.github.io), a global network of high school hackers & makers._
